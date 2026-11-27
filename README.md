@@ -3,7 +3,7 @@ An application to organize my financial life.
 # Setup
 Requirements:
 - Python 3.14
-- MySQL 8.4 (on Ubuntu: `sudo apt install mysql-server`; run the SQL commands below in `sudo mysql`)
+- MySQL 8.4
 
 ### 1. Database
 Create the application database and user. Choose a password and use it in `.env` (step 3):
